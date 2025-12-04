@@ -10,3 +10,4 @@ const httpRequest = async (alpha2Code: any) => {
 }
 
 export default httpRequest;
+
